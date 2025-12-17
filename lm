@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="LM Industrial Suppliers - Your trusted partner for industrial and safety supplies. Quality equipment, expert service, delivered on time." />
+  <title>LM Industrial Suppliers | Industrial & Safety Equipment</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+<!-- Floating WhatsApp Button -->
+<a href="https://wa.me/27123456789?text=Hello%2C%20I%27d%20like%20to%20inquire%20about%20your%20industrial%20supplies"
+   class="whatsapp-float"
+   target="_blank"
+   rel="noopener"
+   aria-label="Contact us on WhatsApp">
+  <svg viewBox="0 0 32 32" fill="currentColor">
+    <path d="M16 0C7.164 0 0 7.164 0 16c0 2.828.736 5.484 2.024 7.788L.06 31.804l8.304-2.172C10.612 31.26 13.244 32 16 32c8.836 0 16-7.164 16-16S24.836 0 16 0z"/>
+  </svg>
+</a>
+
+<!-- Header -->
+<header class="header" id="header">
+  <nav class="nav container">
+    <div class="nav__brand">
+      <span class="nav__logo">LM</span>
+      <span class="nav__title">Industrial Suppliers</span>
+    </div>
+
+    <div class="nav__menu" id="nav-menu">
+      <ul class="nav__list">
+        <li><a href="#home" class="nav__link active">Home</a></li>
+        <li><a href="#about" class="nav__link">About</a></li>
+        <li><a href="#services" class="nav__link">Services</a></li>
+        <li><a href="#contact" class="nav__link">Contact</a></li>
+      </ul>
+    </div>
+
+    <button class="nav__toggle" id="nav-toggle" aria-label="Toggle navigation">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+</header>
+
+<!-- Main -->
+<main class="main">
+
+<!-- HOME -->
+<section class="home section" id="home">
+  <div class="container home__container">
+    <div class="home__content">
+      <span class="home__subtitle">Industrial Excellence Since 2010</span>
+      <h1 class="home__title">
+        <span>Powering Industry</span><br />
+        <span>With Quality Supplies</span>
+      </h1>
+      <p class="home__description">
+        From personal protective equipment to heavy-duty industrial tools, we deliver the supplies that keep your operations running safely and efficiently.
+      </p>
+
+      <div class="home__buttons">
+        <a class="button button--primary" target="_blank"
+           href="https://wa.me/27123456789?text=Hello%2C%20I%27d%20like%20to%20request%20a%20quote">
+          Request Quote via WhatsApp
+        </a>
+        <a href="#services" class="button button--secondary">Our Services</a>
+      </div>
+    </div>
+
+    <div class="home__stats">
+      <div class="stat"><strong>500+</strong><span>Clients</span></div>
+      <div class="stat"><strong>15K+</strong><span>Products</span></div>
+      <div class="stat"><strong>24/7</strong><span>Support</span></div>
+      <div class="stat"><strong>14+</strong><span>Years</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="about section" id="about">
+  <div class="container">
+    <h2>About LM Industrial Suppliers</h2>
+    <p>
+      Founded in 2010, LM Industrial Suppliers has grown into one of South Africa’s trusted industrial and safety equipment providers.
+    </p>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section class="services section" id="services">
+  <div class="container">
+    <h2>Our Services & Product Range</h2>
+
+    <div class="services__grid">
+      <article class="service-card">
+        <h3>Personal Protective Equipment</h3>
+        <p>Hard hats, safety footwear, respirators, gloves, and high-visibility clothing.</p>
+      </article>
+
+      <article class="service-card">
+        <h3>Industrial Tools & Equipment</h3>
+        <p>Power tools, pneumatic systems, lifting and workshop machinery.</p>
+      </article>
+
+      <article class="service-card">
+        <h3>Safety Signage & First Aid</h3>
+        <p>Workplace signage, fire safety, first aid kits and compliance equipment.</p>
+      </article>
+
+      <article class="service-card">
+        <h3>Maintenance Supplies</h3>
+        <p>Lubricants, fasteners, abrasives, chemicals and adhesives.</p>
+      </article>
+    </div>
+
+    <a class="button button--primary"
+       target="_blank"
+       href="https://wa.me/27123456789?text=Hello%2C%20I%20need%20help%20selecting%20industrial%20supplies">
+      Chat with an Expert
+    </a>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact section" id="contact">
+  <div class="container">
+    <h2>Contact Us</h2>
+
+    <form id="contact-form" class="contact__form">
+      <input type="text" name="name" placeholder="Full Name" required />
+      <input type="email" name="email" placeholder="Email Address" required />
+      <input type="tel" name="phone" placeholder="Phone Number" required />
+      <textarea name="message" placeholder="Your Message" required></textarea>
+      <button class="button button--primary" type="submit">Send Message</button>
+    </form>
+
+    <p>
+      WhatsApp: <a href="https://wa.me/27123456789">+27 12 345 6789</a><br />
+      Email: sales@lmindustrial.co.za
+    </p>
+  </div>
+</section>
+
+</main>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="container">
+    <p>&copy; 2024 LM Industrial Suppliers. All rights reserved.</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
